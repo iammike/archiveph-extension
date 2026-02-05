@@ -1,0 +1,15 @@
+# Build artifacts
+*.zip
+
+# Editor/IDE
+.DS_Store
+*.swp
+
+# Temp files
+screenshots/*-raw.png
+screenshots/*-cropped.png
+screenshots/*-base.png
+screenshots/*-final.png
+screenshots/screenshot-*.png
+icons/convert.html
+icons/*-preview.png

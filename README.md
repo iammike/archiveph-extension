@@ -2,8 +2,6 @@
 
 A minimal Chrome extension that opens the current page on archive.ph with one click.
 
-![Archive.ph result](screenshots/step3-store.png)
-
 ## Install
 
 **[Chrome Web Store](https://chrome.google.com/webstore/detail/archiveph-opener)** (pending review)
